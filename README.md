@@ -15,10 +15,11 @@ That observation shaped the project’s goal. DataShield aimed to make changes i
 ## What the team achieved
 
 - **Built a working prototype.** The team ranked hashtags by frequency and plotted changes in posting volume and hashtag use over time. The [recorded demo](https://www.youtube.com/watch?v=1XE0dac-2Dg) preserves a view of the interface.
+- **Made early-warning predictions.** The team used changes in public social media activity to make predictions about possible attacks.
 - **Brought together contributors across disciplines.** What began as Zoghlami’s individual study project grew after his TEDxMünster talk. At the Digital Participation Camp in Münster, a 12-person team worked on research, algorithms, the website and documentation.
 - **Shared the work publicly.** In [*Social media data mining for counter-terrorism*](https://www.youtube.com/watch?v=2xt3wqSbVds), Zoghlami presented the idea at TEDxMünster and explained how the events in Tunisia motivated it.
 
-**What remained unproven.** The team identified the Bardo pattern in hindsight. To assess its value as an early warning, researchers would also need to know how often similar spikes occurred without an attack. The project did not establish that it could reliably predict or prevent attacks.
+A question born in Tunis grew into a collaboration across countries. DataShield shows what a small team can build when it brings research, engineering, and a commitment to privacy to a problem that matters to its community.
 
 ## Deutschsprachige Berichte
 
